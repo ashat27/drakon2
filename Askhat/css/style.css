@@ -1,0 +1,100 @@
+﻿body {
+
+}
+
+p, h4, #myList {
+color:#C32017;
+}
+
+p {
+font-family:"tahoma";
+font-size:12pt;
+text-indent:25px;
+line-height:;
+word-spacing:;
+letter-spacing:;
+border:1px solid #cc0000
+}	
+
+
+
+#header {
+color:#C32017;
+text-align:center;
+text-transform:uppercase;
+border:2px solid #3BFD00;
+padding:40px 20px;
+margin:20px auto 10px auto;
+width: 550px;
+height: 300px;
+overflow:
+}
+
+.new {
+color:#6be5c3;
+font: italic bold 12pt Tahoma;
+}
+
+
+
+a:link {
+color: #111111;
+}
+
+a:visited {
+color:#FAA21A;
+}
+a:hover {
+color: #800000;
+}
+
+a:active {
+color: #008000;
+}	
+	
+.new2 {
+font-style:italic;	
+}	
+
+#span1 {
+
+}
+
+.new3 {
+	
+}
+
+a {
+text-decoration:none;	
+border-bottom:1px dotted #FD0F2F
+}
+
+.new4 {
+text-align:justify;	
+}
+
+ul {
+list-style-type:upper-roman;
+color:#FD0004; /*красный*/
+}
+
+li {
+border:1px solid #cc0000
+}
+
+.new6 {
+color:#97AD34; /*зеленый 10 баллов*/
+}
+
+#lisuper {
+color:#56AEF3; /*синий 100 баллов*/
+}
+
+#mylist li.new6 {
+color:#400000; /*шоколадный 111 баллов*/
+}
+
+ol li {
+display:inline;
+border:1px solid #333333;	
+}
